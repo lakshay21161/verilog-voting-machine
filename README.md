@@ -67,15 +67,7 @@ PASS
 
 ![Simulation waveform](waveform.png)
 
-## What I changed from the original tutorial
 
-This project started from a YouTube tutorial (see Credits). I then made these changes:
-
-| Problem in the original | Fix |
-|---|---|
-| LEDs could show 255 when switching to results mode during a flash | Results now follow the buttons directly, and the LEDs are off when no button is held |
-| Viewing a result could cause a false vote flash after returning to voting mode | The flash timer now starts only in voting mode |
-| One person could vote many times | Added the `next_voter` button and the `ready` lock |
 
 ## Limitations
 
@@ -91,8 +83,4 @@ This project started from a YouTube tutorial (see Credits). I then made these ch
 - Make the hold and flash times parameters
 - Prevent the vote totals from overflowing
 
-## Credits
 
-The base design comes from the YouTube tutorial
-[Voting Machine in Verilog](https://www.youtube.com/watch?v=bTCQ7UPhTH4).
-The changes listed above were made on top of it as a learning project.
